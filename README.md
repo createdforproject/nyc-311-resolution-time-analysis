@@ -100,7 +100,7 @@ Power BI images/      dashboard screenshots
 SQL queries/
   bronze_query.sql
   silver_query.sql
-  gold_query.sql
+  gold_queries.sql
 data_quality_log.md
 README.md
 ```
