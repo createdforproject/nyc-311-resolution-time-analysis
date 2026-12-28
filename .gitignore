@@ -1,0 +1,8 @@
+data/bronze/
+data/silver/
+*.csv
+*.duckdb
+*.pbix
+nyc_silver.parquet
+nyc_2025.parquet
+nyc_311_2024_2025*.parquet
